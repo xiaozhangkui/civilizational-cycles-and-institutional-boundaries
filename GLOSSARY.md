@@ -1,6 +1,6 @@
 # 中英文核心概念对照表 · Chinese–English Glossary
 
-[中文原文 v1.0](README.md) · [English v1.1](README.en.md) · [含对照表的英文 Word 版](documents/English-v1.1.docx)
+[中文原文 v1.0](README.md) · [English v1.2](README.en.md) · [含对照表的英文 Word 版](documents/English-v1.2.docx) · [单独下载对照表 v1.2](documents/Glossary-v1.2.docx)
 
 各条释义以《生死两端：文明循环与制度边界》中的用法为准。章节号对应中英文版。
 
@@ -13,11 +13,11 @@ Each entry explains how the term is used in *Life and Death — Civilizational C
 | 生死两端 | the two poles of life and death | 从维持存续与丧失存续能力两端推导。<br>The argument starts at both ends. What sustains a civilization? What can deprive it of the ability to endure? | 1.5 |
 | 元条件 | fundamental conditions | 缺少其中任何一项，文明都无法长久存续。<br>Each condition is indispensable. Remove either one and a civilization cannot endure. | 1.1 |
 | 物质生产 | material production | 持续生产维持生活所需的物质资料。<br>The ongoing production of the material goods people need to live. | 1.1 |
-| 认知迭代 | the renewal of knowledge | 发现问题、修正认识、应用并传承新知。<br>People identify problems, revise their understanding, and apply and pass on what they learn. | 1.1 |
+| 认知迭代 | the renewal of knowledge | 发现问题、修正认识、应用并传承新知。<br>People identify problems, revise their understanding in light of experience, and apply and pass on what they learn. | 1.1 |
 | 内忧 | internal troubles | 内部生产、合作、秩序或纠错能力受损。<br>A community’s capacity to sustain production, cooperation, and order or to correct errors is impaired. | 1.2 |
 | 外患 | external threats | 外力危及共同体的安全或自主运行。<br>Foreign aggression or other external pressures threaten a community’s security or ability to function independently. | 1.2 |
 | 相对发展 | relative development | 自身进步仍可能伴随相对落后。<br>A civilization can advance on its own terms while falling behind others. | 1.3 |
-| 战斗力 | military strength | 内部能力转化为抵御外来威胁的力量。<br>A country draws on the resources and skills it develops at home to defend itself against foreign aggression. | 1.3 |
+| 战斗力 | capacity for defense / military strength | 内部能力转化为抵御外来威胁的力量。<br>A community draws on its own capabilities to resist external threats. For armed forces, this means combat effectiveness. | 1.3 |
 | 国度 | country / state | 侧重统治机构及组织形态时译作 state。<br>A country in general discussion. The term “state” emphasizes the organization of political authority. | 1.4 |
 | 文明 | civilization | 能够共享、约束行为并跨代传递的解读系统。<br>A shared way of interpreting the world that governs conduct and can pass from generation to generation. | 1.4 |
 
@@ -28,7 +28,7 @@ Each entry explains how the term is used in *Life and Death — Civilizational C
 | 原点检验法 | testing the starting point | 抽掉一个条件，检验活动能否持续。<br>Remove one condition, hold the others constant, and ask whether the activity can sustain itself. | 2.1 |
 | 人民是主体 | the people are the principal actors | 广大社会成员的劳动与创造不可替代。<br>The work and creativity of the population at large are indispensable to civilization. | 2.2 |
 | 劳动积极性 | motivation to work | 持续投入、主动学习和担责的意愿。<br>The willingness to keep making an effort, take the initiative in learning, and assume responsibility. | 2.5 |
-| 劳动效率 | efficiency at work | 考察整体和长期的投入产出效果。<br>How well the system as a whole turns labor, resources, and knowledge into useful output over time. | 2.5 |
+| 劳动效率 | efficiency at work | 考察整体和长期的投入产出效果。<br>How well the system as a whole turns labor, resources, and knowledge into useful output over the long term. | 2.5 |
 | 劳动创造力 | creativity at work | 提出新问题、试新方法、推广改进成果。<br>The ability to ask new questions, try new methods, and put improvements to wider use. | 2.5 |
 | 三者的一体性 | why the three form a whole | 三者在同一循环中相互支撑、相互调节。<br>Within a single cycle, motivation, efficiency, and creativity reinforce and regulate one another. | 2.6 |
 | 民生 | people’s livelihoods | 涵盖生活保障、尊严、教育及发展机会。<br>The conditions of people’s lives, including economic security, dignity, education, and opportunities to develop. | 3.3 |
@@ -43,12 +43,12 @@ Each entry explains how the term is used in *Life and Death — Civilizational C
 | 文明循环 | civilizational cycles | 考察文明如何持续补充、修复和更新自身。<br>The recurring processes through which a civilization replenishes what it uses, repairs damage, and renews itself. | 9.1 |
 | 社会循环体系 | the social cycle | 民生、经济、规则、分配、文教与制度相互作用。<br>The interplay of livelihoods, the economy, rules, distribution, culture and education, and institutions. | 4.2 |
 | 成果回流 | the return of gains | 劳动和创造的成果反过来改善民生。<br>The fruits of work and creativity flow back to people and improve their livelihoods. | 4.1 |
-| 反馈纠错 | correction through feedback | 需求和结果进入决策，调整后再检验。<br>People’s needs and actual outcomes inform decisions. The effects of each adjustment are tested in practice. | 4.1 |
-| 闭环 | closing the loop | 成果回流与反馈纠错都要落实。<br>The loop closes when gains flow back to people and feedback leads to effective correction. | 4.1 |
-| 关键承重环节 | critical links | 受损后会将局部危机迅速传向全局的环节。<br>Damage to any of these links can quickly turn a local crisis into a crisis for the entire system. | 4.4 |
+| 反馈纠错 | correction through feedback | 需求和结果进入决策，调整后再检验。<br>People’s needs and actual outcomes inform decisions. Those decisions lead to changes in practice, and the results are checked again. | 4.1 |
+| 闭环 | closing the loop | 成果回流与反馈纠错都要落实。<br>Closing the loop requires both a return of gains to people and effective correction of errors through feedback. | 4.1 |
+| 关键承重环节 | critical links | 受损后会将局部危机迅速传向全局的环节。<br>When any of these links breaks, the effects of a local crisis quickly spread throughout the system. | 4.4 |
 | 边界条件 | boundary conditions | 限制循环能否维持的外部条件。<br>Conditions such as external security that set limits on the operation of the internal cycle. | 4.5 |
 | 金字塔结构 | pyramid / extractive structure | 顶端以单向汲取维持自身，缺少自下而上的制约。<br>Those at the top live off what they extract from below. Those below have little power to hold them in check. | 4.6 |
-| 循环结构 | mutually sustaining cycle | 各环节相互提供条件，最高层以民生为目的。<br>Each part sustains the others. The ultimate aim at the top is to secure and improve people’s livelihoods. | 4.6 |
+| 循环结构 | mutually sustaining cycle | 各环节相互提供条件，最高层以民生为目的。<br>Each part sustains the others. The ultimate aim of institutional design at the highest level is to secure and improve people’s livelihoods. | 4.6 |
 | 容错 | room for error | 允许试错，并能发现问题、调整和恢复。<br>Scope to experiment, detect mistakes, adjust, and recover when an attempt fails. | 4.7 |
 
 ## 制度与约束 · Institutions and Their Limits
@@ -76,7 +76,7 @@ Each entry explains how the term is used in *Life and Death — Civilizational C
 | 分配泄漏 | leakage in distribution | 少数人截取成果，成本向他人转移。<br>A minority captures the gains while others are left to bear the costs. | 5.2 |
 | 货币信用泄漏 | erosion of confidence in the currency | 货币贬值侵蚀储蓄并损害信任。<br>As the currency loses value, people’s savings shrink and their trust in the currency erodes. | 5.2 |
 | 合法性泄漏 | loss of legitimacy | 诉求受阻、纠错失灵，制度的接受基础流失。<br>When people cannot make their grievances heard and errors go uncorrected, public acceptance gradually erodes. | 5.2 |
-| 文化泄漏 | cultural leakage | 劳动意义、合作共识和共同价值尺度持续流失。<br>The shared meaning of work, the basis of cooperation, and common standards of value gradually erode. | 5.2 |
-| 文化导向 | how cultural values guide action | 影响人们是否愿意行动以及努力的方向。<br>Cultural values shape people’s willingness to act, the ends they pursue, and their sense of right conduct. | 3.4 |
+| 文化泄漏 | cultural leakage | 劳动意义、合作共识和共同价值尺度持续流失。<br>A shared sense of why work matters, agreement on the terms of cooperation, and common standards of value gradually erode. | 5.2 |
+| 文化导向 | how cultural values guide action | 影响人们是否愿意行动以及努力的方向。<br>Cultural values link living conditions to action. They shape people’s willingness to act, the ends they pursue, and their sense of right and wrong. | 3.4 |
 | 文化共识 | cultural consensus | 共同解读能形成预期、约束行为并允许修正。<br>A shared understanding that shapes expectations, constrains conduct, and remains open to revision. | 3.5 |
 | 文明韧性 | civilizational resilience | 核心解读可跨越政权更替，使文明能重新组织起来。<br>A civilization can pass on its core interpretations across changes of regime and organize itself anew. | 9.1 |

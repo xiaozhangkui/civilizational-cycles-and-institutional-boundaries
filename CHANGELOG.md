@@ -2,7 +2,11 @@
 
 [中文原文](README.md) · [English edition](README.en.md) · [中英文核心概念对照表](GLOSSARY.md)
 
-[中文版 Word v1.0](documents/Chinese-v1.0.docx) · [English Word v1.1](documents/English-v1.1.docx) · [English Word v1.0](documents/English-v1.0.docx)
+[中文版 Word v1.0](documents/Chinese-v1.0.docx) · [English Word v1.2](documents/English-v1.2.docx) · [中英文对照表 Word v1.2](documents/Glossary-v1.2.docx) · [English Word v1.1](documents/English-v1.1.docx) · [English Word v1.0](documents/English-v1.0.docx)
+
+**英文版与术语表 v1.2 定稿　2026年12月31日**　按中文 v1.0 逐段回译复核后，修订英文正文和核心概念对照表。区分循环的目的与闭环的必要条件，澄清制度约束的目标，保留原文对外来侵略、其他外部压力及其后果的不同判断。中文原文、章节顺序与案例均保持不变。
+
+**English edition and glossary v1.2 · December 31, 2026.** This revision follows a comparison of a Chinese back-translation with the original text. It clarifies the purpose of the social cycle, the conditions for closing the loop, and the aim of institutional checks. It also distinguishes foreign aggression from other external pressures and preserves the conditions under which the consequences follow. The Chinese text, chapter order, and examples remain unchanged.
 
 **英文版与术语表 v1.1　2026年12月31日**　以中文 v1.0 为准，精校英文全文和中英文核心概念对照表。明确抵御外来侵略的含义，区分军事侵略与其他外部冲击，校准民生、认知迭代、闭环与文明韧性等概念的译法。中文版保持不变。
 
