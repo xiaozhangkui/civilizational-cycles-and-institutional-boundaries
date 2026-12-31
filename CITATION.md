@@ -8,21 +8,21 @@ Cite the edition you consulted. GitHub’s default citation points to the Chines
 
 ## 中文版 v1.0
 
-肖章奎. 生死两端：文明循环与制度边界[M/OL]. 中文版 v1.0. 2026-12-31. <https://github.com/xiaozhangkui/civilizational-cycles-and-institutional-boundaries/blob/e556d94237a4e77520ec1b45c61eaa5dbc3f42d6/README.md>
+肖章奎. 生死两端：文明存续与制度边界[M/OL]. 中文版 v1.0. 2026-12-31. <https://github.com/xiaozhangkui/civilizational-cycles-and-institutional-boundaries/blob/e59dbca3f951fd3eac006ae0d84f8dc40452f2ae/README.md>
 
 引用示例　（肖章奎，2026，第4.1节）
 
 ## English edition v1.2
 
-Xiao, Z. (2026). *Life and death — Civilizational cycles and institutional boundaries* (English version 1.2). <https://github.com/xiaozhangkui/civilizational-cycles-and-institutional-boundaries/blob/e556d94237a4e77520ec1b45c61eaa5dbc3f42d6/README.en.md>
+Xiao, Z. (2026). *Life and death: Civilizational survival and institutional boundaries* (English version 1.2). <https://github.com/xiaozhangkui/civilizational-cycles-and-institutional-boundaries/blob/e59dbca3f951fd3eac006ae0d84f8dc40452f2ae/README.en.md>
 
 In-text citation for a specific section — (Xiao, 2026, Section 4.1)
 
 ## 中英文核心概念对照表 v1.2
 
-肖章奎. 《生死两端：文明循环与制度边界》中英文核心概念对照表[EB/OL]. v1.2. 2026-12-31. <https://github.com/xiaozhangkui/civilizational-cycles-and-institutional-boundaries/blob/e556d94237a4e77520ec1b45c61eaa5dbc3f42d6/GLOSSARY.md>
+肖章奎. 《生死两端：文明存续与制度边界》中英文核心概念对照表[EB/OL]. v1.2. 2026-12-31. <https://github.com/xiaozhangkui/civilizational-cycles-and-institutional-boundaries/blob/e59dbca3f951fd3eac006ae0d84f8dc40452f2ae/GLOSSARY.md>
 
-Xiao, Z. (2026). *Chinese–English glossary for Life and death — Civilizational cycles and institutional boundaries* (Version 1.2). <https://github.com/xiaozhangkui/civilizational-cycles-and-institutional-boundaries/blob/e556d94237a4e77520ec1b45c61eaa5dbc3f42d6/GLOSSARY.md>
+Xiao, Z. (2026). *Chinese–English glossary for Life and death: Civilizational survival and institutional boundaries* (Version 1.2). <https://github.com/xiaozhangkui/civilizational-cycles-and-institutional-boundaries/blob/e59dbca3f951fd3eac006ae0d84f8dc40452f2ae/GLOSSARY.md>
 
 引用单个词条时，请注明词条名，如“认知迭代”（the renewal of knowledge）。
 
