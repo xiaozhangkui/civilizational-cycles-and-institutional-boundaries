@@ -2,9 +2,9 @@
 
 [中文原文 v1.0](README.md) · [English v1.2](README.en.md) · [含对照表的英文 Word 版](documents/English-v1.2.docx) · [单独下载对照表 v1.2](documents/Glossary-v1.2.docx)
 
-各条释义以《生死两端：文明循环与制度边界》中的用法为准。章节号对应中英文版。
+各条释义以《生死两端：文明存续与制度边界》中的用法为准。章节号对应中英文版。
 
-Each entry explains how the term is used in *Life and Death — Civilizational Cycles and Institutional Boundaries*. Section numbers are the same in both editions.
+Each entry explains how the term is used in *Life and Death: Civilizational Survival and Institutional Boundaries*. Section numbers are the same in both editions.
 
 ## 存续与发展 · Survival and Development
 

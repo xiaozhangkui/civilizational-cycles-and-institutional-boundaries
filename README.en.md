@@ -1,4 +1,4 @@
-# Life and Death — Civilizational Cycles and Institutional Boundaries
+# Life and Death: Civilizational Survival and Institutional Boundaries
 
 [中文原文](README.md) · English · [Chinese–English glossary](GLOSSARY.md) · [Download the English Word edition](documents/English-v1.2.docx)
 
