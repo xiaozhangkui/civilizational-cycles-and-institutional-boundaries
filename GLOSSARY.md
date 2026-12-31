@@ -80,3 +80,19 @@ Each entry explains how the term is used in *Life and Death — Civilizational C
 | 文化导向 | how cultural values guide action | 影响人们是否愿意行动以及努力的方向。<br>Cultural values link living conditions to action. They shape people’s willingness to act, the ends they pursue, and their sense of right and wrong. | 3.4 |
 | 文化共识 | cultural consensus | 共同解读能形成预期、约束行为并允许修正。<br>A shared understanding that shapes expectations, constrains conduct, and remains open to revision. | 3.5 |
 | 文明韧性 | civilizational resilience | 核心解读可跨越政权更替，使文明能重新组织起来。<br>A civilization can pass on its core interpretations across changes of regime and organize itself anew. | 9.1 |
+
+## 版权与引用 · Copyright and Citation
+
+**© 2026 肖章奎　保留所有权利。**
+
+欢迎分享原文链接、开展学术讨论并依法适当引用。引用时，请注明作者、作品名称、所用版本及原文链接。
+
+除法律允许或已有有效授权的情形外，全文转载、翻译、改编、汇编出版或商业性使用本作品，须事先取得作者的书面许可。公开发表不代表作者放弃著作权。
+
+**© 2026 Xiao Zhangkui (肖章奎). All rights reserved.**
+
+You are welcome to share a link to this work, discuss it, and quote from it as permitted by law. When citing it, please give the author’s name, the title, the version you consulted, and a link to the source.
+
+Unless permitted by law or covered by an existing authorization, you must obtain the author’s prior written permission to republish this work in full, translate or adapt it, include it in a published collection, or use it commercially. The author retains copyright upon publication.
+
+[对照表引用格式 · How to cite the glossary](CITATION.md#中英文核心概念对照表-v12) · [BibTeX](CITATION.bib)

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "请按实际使用的版本引用。See CITATION.md for the English edition and the bilingual glossary."
+title: "生死两端：文明循环与制度边界"
+authors:
+  - family-names: "Xiao"
+    given-names: "Zhangkui"
+version: "1.0"
+date-released: "2026-12-31"
+url: "https://github.com/xiaozhangkui/civilizational-cycles-and-institutional-boundaries"
+preferred-citation:
+  type: book
+  title: "生死两端：文明循环与制度边界"
+  authors:
+    - family-names: "Xiao"
+      given-names: "Zhangkui"
+  year: 2026
+  month: 12
+  date-published: "2026-12-31"
+  edition: "中文 v1.0"
+  version: "1.0"
+  languages: [zh]
+  copyright: "© 2026 肖章奎 (Xiao Zhangkui)"
+  url: "https://github.com/xiaozhangkui/civilizational-cycles-and-institutional-boundaries/blob/e556d94237a4e77520ec1b45c61eaa5dbc3f42d6/README.md"

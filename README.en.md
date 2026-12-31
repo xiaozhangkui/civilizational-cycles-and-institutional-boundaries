@@ -749,7 +749,13 @@ Does recognizing the point settle the question of how to build institutions? Men
 
 ## Copyright and Version History of the Chinese Original
 
-**© 2026 Xiao Zhangkui (肖章奎).** All rights reserved. When quoting this work, please give the author, title, and version.
+**© 2026 Xiao Zhangkui (肖章奎). All rights reserved.**
+
+You are welcome to share a link to this work, discuss it, and quote from it as permitted by law. When citing it, please give the author’s name, the title, the version you consulted, and a link to the source.
+
+Unless permitted by law or covered by an existing authorization, you must obtain the author’s prior written permission to republish this work in full, translate or adapt it, include it in a published collection, or use it commercially. The author retains copyright upon publication.
+
+[How to cite the English edition](CITATION.md#english-edition-v12) · [BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff)
 
 The central ideas and the structure of the argument are the author’s own. AI assisted with editing the prose, checking the logic, and drafting additional passages.
 
