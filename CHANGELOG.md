@@ -2,7 +2,11 @@
 
 [中文原文](README.md) · [English edition](README.en.md) · [中英文核心概念对照表](GLOSSARY.md)
 
-[中文版 Word](documents/Chinese-v1.0.docx) · [English Word edition](documents/English-v1.0.docx)
+[中文版 Word v1.0](documents/Chinese-v1.0.docx) · [English Word v1.1](documents/English-v1.1.docx) · [English Word v1.0](documents/English-v1.0.docx)
+
+**英文版与术语表 v1.1　2026年12月31日**　以中文 v1.0 为准，精校英文全文和中英文核心概念对照表。明确抵御外来侵略的含义，区分军事侵略与其他外部冲击，校准民生、认知迭代、闭环与文明韧性等概念的译法。中文版保持不变。
+
+**English edition and glossary v1.1 · December 31, 2026.** Revised the English text and bilingual glossary against the unchanged Chinese v1.0. Clarified the distinction between resisting foreign aggression and responding to other external shocks. Refined the wording of key concepts including people’s livelihoods, the renewal of knowledge, closing the loop, and civilizational resilience.
 
 **v1.0　2026年12月31日**　合并第六章两组同号小节，区分九项制度功能与制度存续的前提。
 
