@@ -815,3 +815,5 @@
 **检索关键词**：生死两端 · 文明存续 · 文明循环 · 制度边界 · 文明韧性 · 肖章奎 · Xiao Zhangkui · 政治哲学 · 政治经济学 · 制度经济学 · 社会理论 · 系统思维 · 开源图书 · 中文哲学著作
 
 **Keywords**: Life and Death: Civilizational Survival and Institutional Boundaries, Xiao Zhangkui, civilizational cycles, institutional boundaries, open-access book, political philosophy, institutional economics, social theory, systems thinking
+
+**主题词**：哲学 · 文明 · 制度 · 资本主义 · 民主 · 集权 · 劳动积极性 · 民生 · 共识 · 分配 · 效率 · 纠错机制 · 合法性 · 财政 · 权力 · 循环体系
