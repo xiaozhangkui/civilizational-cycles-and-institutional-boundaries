@@ -816,4 +816,4 @@
 
 **Keywords**: Life and Death: Civilizational Survival and Institutional Boundaries, Xiao Zhangkui, civilizational cycles, institutional boundaries, open-access book, political philosophy, institutional economics, social theory, systems thinking
 
-**主题词**：哲学 · 文明 · 制度 · 资本主义 · 民主 · 集权 · 劳动积极性 · 民生 · 共识 · 分配 · 效率 · 纠错机制 · 合法性 · 财政 · 权力 · 循环体系
+**主题词**：哲学 · 文明 · 制度 · 资本主义 · 民主 · 集权 · 文明韧性 · 中华文明 · 民生 · 法国骚乱 · 明末 · 魏玛 · 王朝 · 分配 · 阶级 · 官僚 · 财政 · 权力
