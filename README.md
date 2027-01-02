@@ -809,3 +809,9 @@
 ### 一句话
 
 **这篇文章给高中生提供了一套“看制度、看循环、看条件”的判断框架。学生从“背史实”走向“看机制”，回答材料题有了思路，也懂得了制度是一种构建方式，光看标签判断不了好坏。更重要的是，学生学会了在具体条件下，考察多种因素怎样共同影响历史。框架替代不了史实，更不能生搬硬套。它是思考的工具，不能当成标准答案。**
+
+---
+
+**检索关键词**：生死两端 · 文明存续 · 文明循环 · 制度边界 · 文明韧性 · 肖章奎 · Xiao Zhangkui · 政治哲学 · 政治经济学 · 制度经济学 · 社会理论 · 系统思维 · 开源图书 · 中文哲学著作
+
+**Keywords**: Life and Death: Civilizational Survival and Institutional Boundaries, Xiao Zhangkui, civilizational cycles, institutional boundaries, open-access book, political philosophy, institutional economics, social theory, systems thinking
